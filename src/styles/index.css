@@ -1,0 +1,43 @@
+@import './tailwind.css';
+@import './theme.css';
+
+/* PrintEmpire custom styles */
+body {
+  background: #E5E1DA;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif !important;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #8B9A46;
+  cursor: pointer;
+  border: 2px solid #FAF8F5;
+  box-shadow: 0 1px 4px rgba(45, 39, 39, 0.20);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #8B9A46;
+  cursor: pointer;
+  border: 2px solid #FAF8F5;
+  box-shadow: 0 1px 4px rgba(45, 39, 39, 0.20);
+}
+
+/* Hide scrollbar for terminal */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(45, 39, 39, 0.15);
+  border-radius: 2px;
+}
